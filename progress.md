@@ -12,8 +12,8 @@ Mark a question `[x]` only after you can solve it yourself and test it.
 
 ## 02 Number Problems
 
-- [ ] Q06 — Reverse the digits of an integer without converting it to a string.
-- [ ] Q07 — Count the number of digits in an integer.
+- [X] Q06 — Reverse the digits of an integer without converting it to a string.
+- [X] Q07 — Count the number of digits in an integer.
 - [ ] Q08 — Calculate the sum of the digits of an integer.
 - [ ] Q09 — Calculate the factorial of a non-negative integer. Do not use math.factorial().
 - [ ] Q10 — Determine whether an integer is a prime number.

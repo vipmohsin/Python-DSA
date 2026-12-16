@@ -17,3 +17,17 @@ two additional test cases of your own.
 
 # TODO: Write your solution here
 
+n= -58392
+
+# check if the number is negative make it positive
+n = abs(n) if n < 0 else n
+count=0
+
+if n == 0:
+    count=1
+
+while(n > 0):
+    n= n//10
+    count+=1
+
+print(count)
