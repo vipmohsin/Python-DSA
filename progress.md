@@ -14,9 +14,9 @@ Mark a question `[x]` only after you can solve it yourself and test it.
 
 - [X] Q06 — Reverse the digits of an integer without converting it to a string.
 - [X] Q07 — Count the number of digits in an integer.
-- [ ] Q08 — Calculate the sum of the digits of an integer.
-- [ ] Q09 — Calculate the factorial of a non-negative integer. Do not use math.factorial().
-- [ ] Q10 — Determine whether an integer is a prime number.
+- [X] Q08 — Calculate the sum of the digits of an integer.
+- [X] Q09 — Calculate the factorial of a non-negative integer. Do not use math.factorial().
+- [X] Q10 — Determine whether an integer is a prime number.
 
 ## 03 Arrays
 
