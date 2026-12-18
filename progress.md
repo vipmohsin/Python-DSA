@@ -20,11 +20,11 @@ Mark a question `[x]` only after you can solve it yourself and test it.
 
 ## 03 Arrays
 
-- [ ] Q11 — Find the largest element in a list without using max().
-- [ ] Q12 — Find the smallest element in a list without using min().
-- [ ] Q13 — Calculate the sum of list elements without using sum().
-- [ ] Q14 — Count the even and odd numbers in a list.
-- [ ] Q15 — Reverse a list without using reverse() or slicing [::-1].
+- [X] Q11 — Find the largest element in a list without using max().
+- [X] Q12 — Find the smallest element in a list without using min().
+- [X] Q13 — Calculate the sum of list elements without using sum().
+- [X] Q14 — Count the even and odd numbers in a list.
+- [X] Q15 — Reverse a list without using reverse() or slicing [::-1].
 
 ## 04 Array Algorithms
 

@@ -17,3 +17,11 @@ two additional test cases of your own.
 
 # TODO: Write your solution here
 
+n = (4,8,2,15,6)
+smallest = n[0]
+
+for i in range(1,len(n)):
+    if n[i] < smallest:
+        smallest = n[i]
+
+print(f"Min Num: {smallest}")
