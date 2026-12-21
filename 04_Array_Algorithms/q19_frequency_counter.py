@@ -17,3 +17,13 @@ two additional test cases of your own.
 
 # TODO: Write your solution here
 
+n=[1,2,2,3,1,2]
+result ={}
+
+for num in n:
+    if num in result:
+        result[num] +=1
+    else:
+        result[num] =1
+        
+print(result)

@@ -17,3 +17,18 @@ two additional test cases of your own.
 
 # TODO: Write your solution here
 
+n = [4,7,2,9]
+target = 2
+
+index =-1
+
+for i in range(len(n)):
+    if n[i] == target:
+        index = i
+        break
+
+print(index)
+
+# - Best case: O(1) — target is at the first position.
+# - Worst case: O(n) — target is at the end or absent.
+# - Space: O(1) — no additional data structure.

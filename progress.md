@@ -29,16 +29,17 @@ Mark a question `[x]` only after you can solve it yourself and test it.
 ## 04 Array Algorithms
 
 - [X] Q16 — Find the second-largest distinct number without sorting the list.
-- [ ] Q17 — Create a list of unique elements while preserving their original order.
-- [ ] Q18 — Find the target in a list. Return its index (zero-based), or -1 if absent.
-- [ ] Q19 — Count how many times each element appears in a list.
+- [X] Q17 — Create a list of unique elements while preserving their original order.
+- [X] Q18 — Find the target in a list. Return its index (zero-based), or -1 if absent.
+- [X] Q19 — Count how many times each element appears in a list.
 
 ## 05 Strings
 
-- [ ] Q20 — Check whether a word reads the same forward and backward. Do not use slicing [::-1].
+- [X] Q20 — Check whether a word reads the same forward and backward. Do not use slicing [::-1].
 
 ## Notes
 
-- Date started: 
-- Topics to revise: 
-- Questions to retry: 
+- Date started: 16 December 2026
+- Topics to revise: None
+- Questions to retry: None
+- Date started: 21 December 2026
