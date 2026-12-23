@@ -29,3 +29,5 @@ while left < right:
         break
 else:
     print("Palindrome")
+    
+sum
