@@ -13,24 +13,28 @@
 
 n = [2, 1, 5, 1, 3, 2]
 k = 3
-current_sum =0
+if 0 < k <= len(n):
 
-for i in range(k):
-    current_sum += n[i]
+    current_sum =0
+
+    for i in range(k):
+        current_sum += n[i]
 
 
-maximum_sum= current_sum
+    maximum_sum= current_sum
 
-for i in range(len(n)-k):
+    for i in range(len(n)-k):
+        
+        current_sum -= n[i]
+        current_sum += n[i+k]
+        
+        if current_sum > maximum_sum:
+            maximum_sum = current_sum
+        
+    print(maximum_sum)   
+else:
+    print(f"A subarray of size {k} cannot exist in an array of size {len(n)}.")
     
-    current_sum -= n[i]
-    current_sum += n[i+k]
-    
-    if current_sum > maximum_sum:
-        maximum_sum = current_sum
-    
-print(maximum_sum)   
-
 # Complexity analysis
 # Time	O(n)
 # Auxiliary space	O(1)
