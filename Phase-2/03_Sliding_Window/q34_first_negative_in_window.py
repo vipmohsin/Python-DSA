@@ -15,12 +15,12 @@
 # [-1, -1, -7, -15, -15, 0]
 
 
-from collections import deque
+
 
 n = [12, -1, -7, 8, -15, 30, 16, 28]
 k = 3
 
-queue = deque()
+queue = []
 result = []
 
 for i in range(len(n)):
@@ -31,7 +31,7 @@ for i in range(len(n)):
 
     # Remove negative numbers outside the window
     if queue and queue[0] <= i - k:
-        queue.popleft()
+        queue.pop(0)
 
     # Process each complete window
     if i >= k - 1:
